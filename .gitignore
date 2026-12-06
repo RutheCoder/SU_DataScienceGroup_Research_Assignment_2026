@@ -1,0 +1,11 @@
+outputs*/
+*/datasets_restricted/
+*/deployment_restricted/
+*/state/
+00. Raw Data/
+*.xlsx
+*.csv
+*.pkl
+*.joblib
+*.pt
+*.zip
