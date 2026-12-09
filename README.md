@@ -10,6 +10,7 @@ The code book carries out the method set out in **Chapter 3** of the thesis and 
 |---|---|
 | `Workforce_Demand_Forecast_Codebook_vF_submission_final.ipynb` | The code book (Jupyter notebook) |
 | `requirements_pinned.txt` | Python and package versions of the reported run |
+| `Initial data review and checks.ipynb` |
 | `README.md` | This file |
 
 The data extracts and every restricted output are covered by a non-disclosure agreement and are **not** included (see *Data and confidentiality*).
