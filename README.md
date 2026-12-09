@@ -8,7 +8,7 @@ The code book carries out the method set out in **Chapter 3** of the thesis and 
 
 | File | Purpose |
 |---|---|
-| `Workforce_Demand_Forecast_Codebook_vF_submission_alternative.ipynb` | The code book (Jupyter notebook) |
+| `Workforce_Demand_Forecast_Codebook_vF_submission_final.ipynb` | The code book (Jupyter notebook) |
 | `requirements_pinned.txt` | Python and package versions of the reported run |
 | `README.md` | This file |
 
